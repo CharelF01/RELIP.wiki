@@ -1,1 +1,1 @@
-You can find the complete documentation as a PDF file [here].(https://github.com/CharelF01/RELIP/blob/main/Docu/RELIP%20Final%20Docu.pdf)
+You can find the complete documentation as a PDF file [here](https://github.com/CharelF01/RELIP/blob/main/Docu/RELIP%20Final%20Docu.pdf).
